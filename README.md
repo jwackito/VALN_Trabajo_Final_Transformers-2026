@@ -106,7 +106,7 @@ git checkout -b entrega/APELLIDO__Nombre
 La carpeta ya existe en `entregas/` y su nombre debe coincidir exactamente con
 `APELLIDO1_APELLIDO2__Nombre1_Nombre2`:
 
-```
+```bash
 cp entrega_transformers_enunciado.ipynb entregas/APELLIDO__Nombre/entrega_transformers.ipynb
 ```
 
